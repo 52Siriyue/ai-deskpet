@@ -1,5 +1,9 @@
 # 🐾 AI 桌宠（DeskPet）
 
+![ai-deskpet](assets/social-preview.png)
+
+**English**: AI-DeskPet is an AI desktop pet framework for Windows built with Python and PyQt5. Two characters with independent personas chat through streaming LLM output with a visible ReAct tool loop. It bundles 11 tools (reminders, memo, pomodoro, clock, calculator, web search, mini games and more), long-term memory plus a RAG knowledge base, fullscreen animated reminders, screenshot OCR Q&A, clipboard Q&A and multi-agent routing. Characters and assets are config-driven, so new pets can be generated from uploaded material. The earlier cute-deskpet repository has been merged into this one.
+
 桌面上的 AI 桌宠框架：双角色桌宠 + LLM 聊天（流式输出）+ 11 个工具 + 全屏动画提醒 + 聊天记录窗口 + 截图/划词问答。
 
 > **已合并两个仓库**：cute-deskpet（经典桌宠） + ai-deskpet（AI 增强）→ 本仓库。
